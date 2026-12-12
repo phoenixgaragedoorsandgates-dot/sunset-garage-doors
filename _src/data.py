@@ -461,11 +461,11 @@ DOOR_STYLES = [
         "specs": ["24 gauge steel", "Deep woodgrain texture", "All 8 colors", "Steel Back"],
     },
     {
-        "name": "Modern Flush",
+        "name": "Flush Smooth",
         "image": "newdoor-white-flush",
         "alt": "White modern flush-panel garage door",
         "text": "Smooth, flat panels with clean horizontal lines, a great match for modern and mid-century homes. Add a single side window, a vertical stack of windows, or keep it solid.",
-        "specs": ["24 gauge steel", "Smooth or woodgrain texture", "Optional long or side windows", "Steel Back"],
+        "specs": ["24 gauge steel", "Smooth texture", "Optional long or side windows", "Steel Back"],
     },
     {
         "name": "Modern Line",
