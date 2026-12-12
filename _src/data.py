@@ -50,7 +50,7 @@ FAQS = [
     ("Are you licensed?",
      "Yes. Sunset Garage Doors is a licensed California contractor, license #1136120."),
     ("What warranty do you offer?",
-     "Every repair comes with a 1-year warranty and every installation comes with a 3-year warranty."),
+     "Repairs and opener installations come with a 1-year warranty. Full garage door installations come with a 3-year warranty."),
     ("Do you offer financing?",
      "Yes. We offer financing through Acorn Finance, so you can pay for a new garage door or opener over time. Call us to get started."),
     ("Which brands do you install?",
@@ -179,7 +179,7 @@ SERVICES = [
         "summary": "New LiftMaster and Chamberlain openers installed.",
         "intro": [
             "A new opener can make your garage quieter, safer and smarter. We install LiftMaster and Chamberlain openers, including quiet belt-drive models and openers you can control from your phone.",
-            "Every opener installation is covered by our 3-year installation warranty.",
+            "Every opener installation is covered by our 1-year warranty.",
         ],
         "signs": [
             "Your opener is loud, slow or unreliable",
@@ -206,7 +206,7 @@ SERVICES = [
         "summary": "New doors in the style and color you want, installed clean.",
         "intro": [
             "A new garage door is one of the most visible upgrades you can make to your home. We install new residential garage doors from CHI Overhead Doors, Instock Garage Doors and Elegant Garage Doors in a range of styles, colors, wood-grain finishes, windows and insulation options.",
-            "Every installation is covered by our 3-year warranty, and financing is available through Acorn Finance.",
+            "Every new door installation is covered by our 3-year warranty, and financing is available through Acorn Finance.",
         ],
         "signs": [
             "Panels are dented, cracked or rotted",
@@ -247,7 +247,7 @@ SERVICES = [
         "intro": [
             "Sunset Garage Doors installs commercial sectional garage doors for shops, warehouses, auto bays, storage units and other businesses across Monrovia and the San Gabriel Valley.",
             "We offer steel doors in 20, 22 and 24 gauge. The lower the gauge number, the thicker the steel: 20 gauge is the heaviest-duty of the three, and 24 gauge is a lighter, more budget-friendly option. We'll help you choose the right one for how hard the door gets used.",
-            "Every installation is covered by our 3-year warranty.",
+            "Every new door installation is covered by our 3-year warranty.",
         ],
         "signs": [
             "Your commercial door is dented, bent or won't seal",

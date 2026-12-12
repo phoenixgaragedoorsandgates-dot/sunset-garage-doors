@@ -295,7 +295,7 @@ def home():
     <div><span class="fact-k">In business</span><span class="fact-v">{BIZ["years"]} years</span></div>
     <div><span class="fact-k">Service</span><span class="fact-v">Same day</span></div>
     <div><span class="fact-k">Repair warranty</span><span class="fact-v">1 year</span></div>
-    <div><span class="fact-k">Install warranty</span><span class="fact-v">3 years</span></div>
+    <div><span class="fact-k">Door install warranty</span><span class="fact-v">3 years</span></div>
   </div>
 </section>
 
@@ -317,7 +317,7 @@ def home():
       </div>
       <div class="prose-lg">
         <p>Sunset Garage Doors has fixed and installed garage doors across the San Gabriel Valley for {BIZ["years"]} years, from our shop on Foothill Blvd in Monrovia.</p>
-        <p>We explain exactly what's wrong, fix it properly, and put our warranty in writing: one year on every repair, three years on every installation.</p>
+        <p>We explain exactly what's wrong, fix it properly, and put our warranty in writing: one year on repairs and opener installs, three years on full garage door installations.</p>
         <p>When something goes wrong later, you're calling a local, licensed contractor you can reach, not a call center.</p>
       </div>
     </div>
@@ -382,7 +382,7 @@ def home():
 """
     faqs = faq_schema(FAQS)
     return page("/", "Garage Door Repair & Installation in Monrovia, CA | Sunset Garage Doors",
-                f"Same-day garage door repair, spring replacement, opener repair and new garage door installation in Monrovia and the San Gabriel Valley. Licensed, 1-year repair and 3-year install warranty. Call {PHONE}.",
+                f"Same-day garage door repair, spring replacement, opener repair and new garage door installation in Monrovia and the San Gabriel Valley. Licensed, 1-year repair and 3-year door install warranty. Call {PHONE}.",
                 body, schemas=[faqs])
 
 
@@ -392,7 +392,7 @@ def services_index():
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / Services</nav>
     <h1 class="h-xl">Garage door services</h1>
-    <p class="lead">Repairs, springs, openers and new garage doors for homes in Monrovia and across the San Gabriel Valley. 1-year warranty on repairs, 3-year warranty on installations.</p>
+    <p class="lead">Repairs, springs, openers and new garage doors for homes in Monrovia and across the San Gabriel Valley. 1-year warranty on repairs and opener installs, 3-year warranty on new garage door installations.</p>
   </div>
 </section>
 <section class="section"><div class="wrap">{service_rows(SERVICES)}</div></section>
@@ -452,7 +452,7 @@ def service_page(s):
       <div><span class="fact-k">In business</span><span class="fact-v">{BIZ["years"]} years</span></div>
       <div><span class="fact-k">Service</span><span class="fact-v">Same day</span></div>
       <div><span class="fact-k">Repair warranty</span><span class="fact-v">1 year</span></div>
-      <div><span class="fact-k">Install warranty</span><span class="fact-v">3 years</span></div>
+      <div><span class="fact-k">Door install warranty</span><span class="fact-v">3 years</span></div>
     </div>
   </div>
 </section>
@@ -476,7 +476,7 @@ def service_page(s):
         "provider": {"@id": BIZ_ID}, "areaServed": [{"@type": "City", "name": f"{c}, CA"} for c in CITIES],
     }
     return page(f"/{s['slug']}/", f"{s['title']} | Sunset Garage Doors",
-                f"{s['summary']} Licensed (#{BIZ['license']}), 1-year repair and 3-year install warranty. Serving Monrovia & the San Gabriel Valley. Call {PHONE}.",
+                f"{s['summary']} Licensed (#{BIZ['license']}), 1-year repair and 3-year door install warranty. Serving Monrovia & the San Gabriel Valley. Call {PHONE}.",
                 body, schemas=[svc, faq_schema(s["faqs"]), crumbs_schema([("Home", "/"), ("Services", "/services/"), (s["name"], f"/{s['slug']}/")])],
                 og_image=s["image"], active="/services/")
 
@@ -757,7 +757,7 @@ def llms_txt():
         f"- Address: {BIZ['street']}, {BIZ['city']}, {BIZ['region']} {BIZ['zip']}",
         f"- Hours: {hours}",
         "- Same-day service available for repairs",
-        "- Warranty: 1 year on all repairs, 3 years on all installations",
+        "- Warranty: 1 year on repairs and opener installations, 3 years on full garage door installations",
         "- Financing: available through Acorn Finance",
         f"- Brands installed: {', '.join(BRANDS)}",
         f"- Cities served: {', '.join(CITIES)}",
