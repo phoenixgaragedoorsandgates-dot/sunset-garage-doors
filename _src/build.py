@@ -294,8 +294,8 @@ def home():
     <div><span class="fact-k">Licensed &amp; insured</span><span class="fact-v">#{BIZ["license"]}</span></div>
     <div><span class="fact-k">In business</span><span class="fact-v">{BIZ["years"]} years</span></div>
     <div><span class="fact-k">Service</span><span class="fact-v">Same day</span></div>
-    <div><span class="fact-k">Repair warranty</span><span class="fact-v">1 year</span></div>
-    <div><span class="fact-k">Door install warranty</span><span class="fact-v">3 years</span></div>
+    <div><span class="fact-k">Warranty</span><span class="fact-v">Labor &amp; parts</span></div>
+    <div><span class="fact-k">Estimates</span><span class="fact-v">In writing</span></div>
   </div>
 </section>
 
@@ -317,7 +317,7 @@ def home():
       </div>
       <div class="prose-lg">
         <p>Sunset Garage Doors has fixed and installed garage doors across the San Gabriel Valley for {BIZ["years"]} years, from our shop on Foothill Blvd in Monrovia.</p>
-        <p>We explain exactly what's wrong, fix it properly, and put our warranty in writing: one year on repairs and opener installs, three years on full garage door installations.</p>
+        <p>We explain exactly what's wrong, fix it properly, and put our warranty in writing: labor and parts, listed on your estimate and invoice.</p>
         <p>When something goes wrong later, you're calling a local, licensed contractor you can reach, not a call center.</p>
       </div>
     </div>
@@ -382,7 +382,7 @@ def home():
 """
     faqs = faq_schema(FAQS)
     return page("/", "Garage Door Repair & Installation in Monrovia, CA | Sunset Garage Doors",
-                f"Same-day garage door repair, spring replacement, opener repair and new garage door installation in Monrovia and the San Gabriel Valley. Licensed, 1-year repair and 3-year door install warranty. Call {PHONE}.",
+                f"Same-day garage door repair, spring replacement, opener repair and new garage door installation in Monrovia and the San Gabriel Valley. Licensed, labor and parts warranty on every job. Call {PHONE}.",
                 body, schemas=[faqs])
 
 
@@ -392,7 +392,7 @@ def services_index():
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / Services</nav>
     <h1 class="h-xl">Garage door services</h1>
-    <p class="lead">Repairs, springs, openers and new garage doors for homes in Monrovia and across the San Gabriel Valley. 1-year warranty on repairs and opener installs, 3-year warranty on new garage door installations.</p>
+    <p class="lead">Repairs, springs, openers and new garage doors for homes in Monrovia and across the San Gabriel Valley. Written labor and parts warranty on every job.</p>
   </div>
 </section>
 <section class="section"><div class="wrap">{service_rows(SERVICES)}</div></section>
@@ -451,8 +451,8 @@ def service_page(s):
       <div><span class="fact-k">Licensed &amp; insured</span><span class="fact-v">#{BIZ["license"]}</span></div>
       <div><span class="fact-k">In business</span><span class="fact-v">{BIZ["years"]} years</span></div>
       <div><span class="fact-k">Service</span><span class="fact-v">Same day</span></div>
-      <div><span class="fact-k">Repair warranty</span><span class="fact-v">1 year</span></div>
-      <div><span class="fact-k">Door install warranty</span><span class="fact-v">3 years</span></div>
+      <div><span class="fact-k">Warranty</span><span class="fact-v">Labor &amp; parts</span></div>
+      <div><span class="fact-k">Estimates</span><span class="fact-v">In writing</span></div>
     </div>
   </div>
 </section>
@@ -476,7 +476,7 @@ def service_page(s):
         "provider": {"@id": BIZ_ID}, "areaServed": [{"@type": "City", "name": f"{c}, CA"} for c in CITIES],
     }
     return page(f"/{s['slug']}/", f"{s['title']} | Sunset Garage Doors",
-                f"{s['summary']} Licensed (#{BIZ['license']}), 1-year repair and 3-year door install warranty. Serving Monrovia & the San Gabriel Valley. Call {PHONE}.",
+                f"{s['summary']} Licensed (#{BIZ['license']}), labor and parts warranty on every job. Serving Monrovia & the San Gabriel Valley. Call {PHONE}.",
                 body, schemas=[svc, faq_schema(s["faqs"]), crumbs_schema([("Home", "/"), ("Services", "/services/"), (s["name"], f"/{s['slug']}/")])],
                 og_image=s["image"], active="/services/")
 
@@ -556,7 +556,7 @@ def door_styles_page():
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / Door Styles</nav>
     <h1 class="h-xl">Garage door styles &amp; options</h1>
-    <p class="lead">From classic raised panels to modern full-view glass. Pick a style, a color, insulation and windows, and we'll install it with a 3-year warranty. Financing available.</p>
+    <p class="lead">From classic raised panels to modern full-view glass. Pick a style, a color, insulation and windows, and we'll install it with a written labor and parts warranty. Financing available.</p>
     <div class="btn-row">
       <a class="btn btn-accent" href="sms:{TEL}">{ICON["text"]}Text us for the full catalog</a>
       <a class="btn btn-dark" href="tel:{TEL}">{ICON["phone"]}Call {PHONE}</a>
@@ -757,7 +757,7 @@ def llms_txt():
         f"- Address: {BIZ['street']}, {BIZ['city']}, {BIZ['region']} {BIZ['zip']}",
         f"- Hours: {hours}",
         "- Same-day service available for repairs",
-        "- Warranty: 1 year on repairs and opener installations, 3 years on full garage door installations",
+        "- Warranty: written labor and parts warranty on every job; the length depends on the work and is listed on the estimate and invoice",
         "- Financing: available through Acorn Finance",
         f"- Brands installed: {', '.join(BRANDS)}",
         f"- Cities served: {', '.join(CITIES)}",

@@ -50,7 +50,7 @@ FAQS = [
     ("Are you licensed?",
      "Yes. Sunset Garage Doors is a licensed California contractor, license #1136120."),
     ("What warranty do you offer?",
-     "Repairs and opener installations come with a 1-year warranty. Full garage door installations come with a 3-year warranty."),
+     "Every job comes with a written labor and parts warranty. The length depends on the work and is listed on your estimate and invoice. Manufacturer warranties on doors, openers and parts are passed on to you."),
     ("Do you offer financing?",
      "Yes. We offer financing through Acorn Finance, so you can pay for a new garage door or opener over time. Call us to get started."),
     ("Which brands do you install?",
@@ -70,7 +70,7 @@ SERVICES = [
         "summary": "Noisy, stuck, slow or crooked doors diagnosed and fixed.",
         "intro": [
             "When your garage door stops working, your car is stuck inside, your house isn't secure and you've got a heavy door you can't trust. Sunset Garage Doors repairs residential garage doors across Monrovia and the San Gabriel Valley.",
-            "We find what's actually wrong, explain it clearly, and fix it. Every repair comes with a 1-year warranty.",
+            "We find what's actually wrong, explain it clearly, and fix it. Every repair comes with a written labor and parts warranty.",
         ],
         "signs": [
             "The door won't open or close, or stops partway",
@@ -94,7 +94,7 @@ SERVICES = [
         "summary": "Broken torsion and extension springs replaced and balanced, often the same day.",
         "intro": [
             "A broken spring is the most common garage door repair we do. Springs do the heavy lifting; your opener just guides the door. When one snaps, the door suddenly becomes too heavy to open.",
-            "We replace torsion and extension springs, match them to your door's weight, and balance the door so it moves smoothly and your opener isn't strained. Covered by our 1-year repair warranty.",
+            "We replace torsion and extension springs, match them to your door's weight, and balance the door so it moves smoothly and your opener isn't strained. Covered by our written labor and parts warranty.",
         ],
         "signs": [
             "You heard a loud bang from the garage",
@@ -179,7 +179,7 @@ SERVICES = [
         "summary": "New LiftMaster and Chamberlain openers installed.",
         "intro": [
             "A new opener can make your garage quieter, safer and smarter. We install LiftMaster and Chamberlain openers, including quiet belt-drive models and openers you can control from your phone.",
-            "Every opener installation is covered by our 1-year warranty.",
+            "Every opener installation is covered by our written labor and parts warranty.",
         ],
         "signs": [
             "Your opener is loud, slow or unreliable",
@@ -206,7 +206,7 @@ SERVICES = [
         "summary": "New doors in the style and color you want, installed clean.",
         "intro": [
             "A new garage door is one of the most visible upgrades you can make to your home. We install new residential garage doors from CHI Overhead Doors, Instock Garage Doors and Elegant Garage Doors in a range of styles, colors, wood-grain finishes, windows and insulation options.",
-            "Every new door installation is covered by our 3-year warranty, and financing is available through Acorn Finance.",
+            "Every new door installation is covered by our written labor and parts warranty, and financing is available through Acorn Finance.",
         ],
         "signs": [
             "Panels are dented, cracked or rotted",
@@ -247,7 +247,7 @@ SERVICES = [
         "intro": [
             "Sunset Garage Doors installs commercial sectional garage doors for shops, warehouses, auto bays, storage units and other businesses across Monrovia and the San Gabriel Valley.",
             "We offer steel doors in 20, 22 and 24 gauge. The lower the gauge number, the thicker the steel: 20 gauge is the heaviest-duty of the three, and 24 gauge is a lighter, more budget-friendly option. We'll help you choose the right one for how hard the door gets used.",
-            "Every new door installation is covered by our 3-year warranty.",
+            "Every new door installation is covered by our written labor and parts warranty.",
         ],
         "signs": [
             "Your commercial door is dented, bent or won't seal",
@@ -284,7 +284,7 @@ SERVICES = [
             "The door sags or drags on the ground",
             "The wood is cracked, warped or rotting",
         ],
-        "what": "Repairs are covered for 1 year and new installations for 3 years.",
+        "what": "Repairs and new installations come with a written labor and parts warranty.",
         "faqs": [
             ("Can you build a one-piece door to fit my opening?", "Yes. We custom-make one-piece doors on site, building the frame to the exact size of your garage opening, then install it with new arms and springs."),
             ("Are one-piece doors still worth repairing?", "Often, yes. Springs and hardware can usually be replaced. If the door itself is rotted or warped, replacement usually makes more sense, and we'll give you both options."),
@@ -305,7 +305,7 @@ SERVICES = [
         "summary": "Worn rollers and cracked hinges replaced for a smooth, quiet door.",
         "intro": [
             "Rollers and hinges move every time your door does. When they wear out, the door gets noisy, shaky and harder on your opener. A cracked hinge can also damage your door panels.",
-            "We replace worn rollers with smooth, quiet nylon rollers and swap out cracked or bent hinges. Covered by our 1-year repair warranty.",
+            "We replace worn rollers with smooth, quiet nylon rollers and swap out cracked or bent hinges. Covered by our written labor and parts warranty.",
         ],
         "signs": [
             "Grinding or rattling as the door moves",
@@ -331,7 +331,7 @@ SERVICES = [
         "summary": "Frayed or snapped lift cables and worn drums replaced.",
         "intro": [
             "Lift cables run from the bottom of your garage door up to the drums on the spring shaft. Together with the springs, they raise and lower the door evenly. When a cable frays, snaps or slips off its drum, the door can hang crooked, jam or come off track.",
-            "We replace worn or broken cables and drums, re-seat cables on the drums and balance the door so both sides lift evenly. Covered by our 1-year repair warranty.",
+            "We replace worn or broken cables and drums, re-seat cables on the drums and balance the door so both sides lift evenly. Covered by our written labor and parts warranty.",
         ],
         "signs": [
             "A cable is frayed, rusty or has broken strands",
