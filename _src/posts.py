@@ -7,7 +7,7 @@ POSTS = [
         "title": "Fake Garage Door Listings: How to Check Who You're Calling",
         "description": "Fake garage door companies show up on Google and Maps. Here's how to check the license with CSLB, look up the business with the state, and spot a scam before you pay.",
         "date": "2026-12-30",
-        "image": "technician-installing",
+        "image": "blog-fake-listing",
         "related": "garage-door-repair",
         "body": """
 <p>Your garage door is stuck, your car is inside, and you call the first company you see online. That's exactly the moment fake listings are made for. Many of the garage door companies you find on the web are real. Some aren't companies at all. A few minutes of checking can save you a lot of money.</p>
