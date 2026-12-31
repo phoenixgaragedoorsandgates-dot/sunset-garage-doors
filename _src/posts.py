@@ -3,6 +3,58 @@ Add new posts at the TOP of the list (newest first)."""
 
 POSTS = [
     {
+        "slug": "fake-garage-door-company-listings",
+        "title": "Fake Garage Door Listings: How to Check Who You're Calling",
+        "description": "Fake garage door companies show up on Google and Maps. Here's how to check the license with CSLB, look up the business with the state, and spot a scam before you pay.",
+        "date": "2026-12-30",
+        "image": "technician-installing",
+        "related": "garage-door-repair",
+        "body": """
+<p>Your garage door is stuck, your car is inside, and you call the first company you see online. That's exactly the moment fake listings are made for. Many of the garage door companies you find on the web are real. Some aren't companies at all. A few minutes of checking can save you a lot of money.</p>
+<h2>This is a real problem, and it happens here</h2>
+<p>NBC4 Los Angeles <a href="https://www.nbclosangeles.com/news/local/i-team-finds-fake-listings-on-google-offers-tips-on-avoiding-fraudulent-services/2649333/" target="_blank" rel="noopener">reported on a Moorpark homeowner</a> who searched Google for garage door repair and called the first listing, which had five-star reviews. She ended up with an $1,850 bill from a company with a different name, and the station found no contractor's license for it. When reporters visited dozens of addresses listed for repair companies, they found a mall, a courthouse, libraries and a grocery store.</p>
+<p>In 2025, Google said it had removed more than 10,000 fake listings from Google Maps and <a href="https://www.cbsnews.com/news/google-maps-fake-listings-lawsuit-scams/" target="_blank" rel="noopener">sued the people it says were behind them</a>.</p>
+<h2>How a fake listing works</h2>
+<p>The name, address and reviews can all be made up. The phone number often goes to a call center that sells your call to whoever pays for it. The person who shows up may have no connection to the company you thought you called, and the price can be much higher than what you heard on the phone. If something goes wrong later, there may be nobody to call back.</p>
+<h2>Check 1: Look up the license with CSLB</h2>
+<p>The Contractors State License Board (CSLB) licenses contractors in California. Looking one up is free.</p>
+<ol>
+<li>Ask for the license number on the phone, before anyone comes out. A licensed contractor must show it in their ads, so it should be easy to find.</li>
+<li>Go to <a href="https://www.cslb.ca.gov/" target="_blank" rel="noopener">cslb.ca.gov</a> and choose the license check.</li>
+<li>Make sure the license is active, and that the business name and phone number match the company you're talking to. Some people use a number that belongs to someone else.</li>
+</ol>
+<p>In California, a job that costs $1,000 or more, counting labor and parts together, needs a licensed contractor. Many spring, opener and new door jobs reach that amount.</p>
+<h2>Check 2: Look up the business with the Secretary of State</h2>
+<p>Corporations and LLCs have to register with the California Secretary of State. Search the company name for free at <a href="https://bizfileonline.sos.ca.gov/search/business" target="_blank" rel="noopener">bizfileonline.sos.ca.gov</a>. Check that the business is active and see when it was registered.</p>
+<p>Not finding a name there doesn't always mean it's a scam. A one-person business may not be registered with the state, and some companies use a different name in public. If you can't find it, ask for the legal business name and compare it with the name on the CSLB license.</p>
+<h2>Check 3: Look closely at the listing</h2>
+<ul>
+<li><strong>The address.</strong> Open it in Street View. Is it a real shop or office, or a store that has nothing to do with garage doors? Some honest companies work from home and hide their address, so ask where they're based.</li>
+<li><strong>The name.</strong> Be careful with very generic names, and with anyone who answers the phone "garage door service" and won't say the company name.</li>
+<li><strong>The reviews.</strong> Look for details about real jobs. A lot of short five-star reviews posted within a few days is a bad sign.</li>
+<li><strong>The website.</strong> It should show a license number, a local address or service area, and the same phone number as the listing.</li>
+</ul>
+<h2>Warning signs when the technician arrives</h2>
+<ul>
+<li>The company name on the truck, shirt or invoice isn't the one you called.</li>
+<li>The price was very low on the phone and jumps once they see the door.</li>
+<li>They won't put the price in writing before starting.</li>
+<li>They push you to decide right now or want full payment before doing the work.</li>
+<li>They want a large deposit. On a home improvement contract in California, the down payment generally can't be more than 10% of the price or $1,000, whichever is less.</li>
+</ul>
+<p>You can say no and send them away, even if they're already in your driveway. A broken door can usually stay closed for a day while you get a second opinion.</p>
+<h2>If you already paid a fake company</h2>
+<ul>
+<li>Keep the invoice, texts, photos and phone number.</li>
+<li>If you paid by card, call your bank and ask about disputing the charge.</li>
+<li>File a complaint with CSLB. It handles complaints about unlicensed contractors too.</li>
+<li>Report the listing in Google Maps so the next homeowner doesn't call it.</li>
+</ul>
+<h2>Check us too</h2>
+<p>Please do the same with us. Sunset Garage Doors is at 507 W Foothill Blvd, Unit B, in Monrovia, and our CSLB license number is 1136120. Look it up before you call. If another company gave you a price that doesn't feel right, text us a photo of the door and we'll tell you what we see.</p>
+""",
+    },
+    {
         "slug": "signs-of-a-broken-garage-door-spring",
         "title": "5 Signs Your Garage Door Spring Is Broken (and What to Do)",
         "description": "How to tell if your garage door spring is broken, why you shouldn't open the door, and what a technician does to fix it.",
